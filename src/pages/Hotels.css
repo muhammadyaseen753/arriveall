@@ -1,0 +1,25 @@
+.hotels-page { padding-top: 56px; }
+
+.filter-bar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 48px;
+  flex-wrap: wrap;
+}
+.filter-search { flex: 2; min-width: 220px; }
+.filter-bar select { flex: 1; min-width: 150px; }
+
+.form-error-banner {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--red);
+  border: 1px solid rgba(232,50,30,0.3);
+  background: rgba(232,50,30,0.08);
+  padding: 14px 18px;
+  margin-bottom: 32px;
+}
+
+@media (max-width: 860px) {
+  .hotels-page { padding-top: 32px; }
+  .filter-bar { flex-direction: column; }
+}
